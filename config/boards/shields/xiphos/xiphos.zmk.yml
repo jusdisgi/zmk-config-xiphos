@@ -1,0 +1,11 @@
+file_format: "1"
+id: xiphos
+name: xiphos
+type: shield
+url: https://github.com/jusdisgi/xiphos
+requires: [pro_micro]
+features:
+  - keys
+siblings:
+  - xiphos_left
+  - xiphos_right

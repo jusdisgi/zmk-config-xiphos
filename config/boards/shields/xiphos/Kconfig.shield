@@ -1,0 +1,8 @@
+# Copyright (c) 2026 Hunter Cook (jusdisgi)
+# SPDX-License-Identifier: MIT
+
+config SHIELD_XIPHOS_LEFT
+    def_bool $(shields_list_contains,xiphos_left)
+
+config SHIELD_XIPHOS_RIGHT
+    def_bool $(shields_list_contains,xiphos_right)

@@ -1,0 +1,19 @@
+# Copyright (c) 2026 Hunter Cook (jusdisgi)
+# SPDX-License-Identifier: MIT
+
+if SHIELD_XIPHOS_LEFT
+
+config ZMK_KEYBOARD_NAME
+    default "xiphos"
+
+config ZMK_SPLIT_ROLE_CENTRAL
+    default y
+
+endif
+
+if SHIELD_XIPHOS_LEFT || SHIELD_XIPHOS_RIGHT
+
+config ZMK_SPLIT
+    default y
+
+endif

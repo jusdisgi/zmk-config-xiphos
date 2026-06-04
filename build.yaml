@@ -1,0 +1,9 @@
+# What GitHub Actions builds. Each entry produces one .uf2 in the artifacts zip.
+include:
+  - board: nice_nano_v2
+    shield: xiphos_left
+  - board: nice_nano_v2
+    shield: xiphos_right
+  # Flash this to a half to wipe stored Bluetooth bonds when re-pairing halves.
+  - board: nice_nano_v2
+    shield: settings_reset
